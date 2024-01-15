@@ -390,7 +390,6 @@ def retrieve_latents(
 class StyleAlignedSDXLPipeline(
     DiffusionPipeline,
     EfficiencyMixin,
-    EfficiencyMixin,
     FromSingleFileMixin,
     StableDiffusionXLLoraLoaderMixin,
     TextualInversionLoaderMixin,

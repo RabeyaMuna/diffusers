@@ -121,7 +121,6 @@ def retrieve_timesteps(
 class AltDiffusionPipeline(
     DiffusionPipeline,
     EfficiencyMixin,
-    EfficiencyMixin,
     TextualInversionLoaderMixin,
     LoraLoaderMixin,
     IPAdapterMixin,

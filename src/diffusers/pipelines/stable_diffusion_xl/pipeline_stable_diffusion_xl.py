@@ -149,7 +149,6 @@ def retrieve_timesteps(
 class StableDiffusionXLPipeline(
     DiffusionPipeline,
     EfficiencyMixin,
-    EfficiencyMixin,
     FromSingleFileMixin,
     StableDiffusionXLLoraLoaderMixin,
     TextualInversionLoaderMixin,

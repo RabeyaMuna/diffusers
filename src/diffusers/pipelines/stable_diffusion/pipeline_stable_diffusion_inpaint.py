@@ -221,7 +221,6 @@ def retrieve_timesteps(
 class StableDiffusionInpaintPipeline(
     DiffusionPipeline,
     EfficiencyMixin,
-    EfficiencyMixin,
     TextualInversionLoaderMixin,
     IPAdapterMixin,
     LoraLoaderMixin,
